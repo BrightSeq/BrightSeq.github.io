@@ -130,7 +130,7 @@ h2{font-size:32px;letter-spacing:-.015em;line-height:1.2;margin-bottom:24px}
 /* Featured Game Card (warm light surface so dark game icons stand out) */
 .game-card{
   display:grid;
-  grid-template-columns:248px 1fr;
+  grid-template-columns:224px 1fr;
   gap:40px;
   align-items:center;
   padding:32px;
@@ -141,21 +141,14 @@ h2{font-size:32px;letter-spacing:-.015em;line-height:1.2;margin-bottom:24px}
   box-shadow:0 18px 40px rgba(20,46,38,.06),0 2px 6px rgba(20,46,38,.04);
 }
 .game-card+.game-card{margin-top:24px}
-.game-art{
-  display:grid;
-  place-items:center;
-  background:linear-gradient(145deg,#f1ece0 0%,#e6dfcf 100%);
-  border:1px solid rgba(20,46,38,.07);
-  border-radius:16px;
-  padding:28px;
-}
-.game-art a{display:block;border-radius:32px}
+.game-art{display:grid;place-items:center}
+.game-art a{display:block;border-radius:36px}
 .game-art img{
   display:block;
-  width:184px;
-  height:184px;
-  border-radius:32px;
-  box-shadow:0 16px 32px rgba(20,46,38,.26),0 4px 10px rgba(20,46,38,.12);
+  width:224px;
+  height:224px;
+  border-radius:36px;
+  box-shadow:0 16px 32px rgba(20,46,38,.22),0 4px 10px rgba(20,46,38,.1);
   transition:transform .2s ease;
 }
 .game-art a:hover img{transform:scale(1.025)}
@@ -286,9 +279,9 @@ footer{
 .footer-links a:hover{color:var(--amber);text-decoration:underline}
 
 @media(max-width:860px){
-  .game-card{grid-template-columns:1fr;gap:26px;padding:24px}
-  .game-art{padding:24px}
-  .game-art img{width:156px;height:156px;border-radius:28px}
+  .game-card{grid-template-columns:1fr;gap:24px;padding:24px}
+  .game-art{justify-items:start}
+  .game-art img{width:144px;height:144px;border-radius:26px}
   .two-col{grid-template-columns:1fr;gap:20px}
   .shot-grid{grid-template-columns:repeat(2,1fr);gap:16px}
   .showcase-stage{padding:26px 20px 24px}
