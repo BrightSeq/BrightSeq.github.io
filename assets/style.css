@@ -226,7 +226,7 @@ h2{font-size:32px;letter-spacing:-.015em;line-height:1.2;margin-bottom:24px}
 .showcase-stage .section-head{margin-bottom:26px}
 .showcase-stage h2{color:#f6f3eb}
 .showcase-stage .small{color:var(--stage-muted)}
-.shot-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.shot-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 20px}
 .shot-card{margin:0}
 .shot-card img{
   display:block;
