@@ -130,8 +130,8 @@ h2{font-size:32px;letter-spacing:-.015em;line-height:1.2;margin-bottom:24px}
 /* Featured Game Card (warm light surface so dark game icons stand out) */
 .game-card{
   display:grid;
-  grid-template-columns:224px 1fr;
-  gap:40px;
+  grid-template-columns:272px 1fr;
+  gap:44px;
   align-items:center;
   padding:32px;
   background:var(--surface);
@@ -142,12 +142,12 @@ h2{font-size:32px;letter-spacing:-.015em;line-height:1.2;margin-bottom:24px}
 }
 .game-card+.game-card{margin-top:24px}
 .game-art{display:grid;place-items:center}
-.game-art a{display:block;border-radius:36px}
+.game-art a{display:block;border-radius:42px}
 .game-art img{
   display:block;
-  width:224px;
-  height:224px;
-  border-radius:36px;
+  width:272px;
+  height:272px;
+  border-radius:42px;
   box-shadow:0 16px 32px rgba(20,46,38,.22),0 4px 10px rgba(20,46,38,.1);
   transition:transform .2s ease;
 }
