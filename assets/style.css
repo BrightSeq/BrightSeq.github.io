@@ -192,26 +192,27 @@ h2{font-size:32px;letter-spacing:-.015em;line-height:1.2;margin-bottom:24px}
   display:inline-flex;
   align-items:center;
   gap:8px;
-  margin-top:24px;
-  margin-left:-8px;
-  padding:6px 10px 6px 8px;
-  border-radius:8px;
+  min-height:44px;
+  margin-top:6px;
+  margin-bottom:0;
+  margin-inline-start:-8px;
+  padding-inline:8px 10px;
+  border-radius:6px;
   font-size:14px;
   font-weight:500;
-  color:var(--ink-muted);
+  color:#52645b;
   text-decoration:none;
 }
 .back-link::before{
   content:"";
-  width:.48em;
-  height:.48em;
-  border-left:1.8px solid currentColor;
-  border-bottom:1.8px solid currentColor;
+  width:.5em;
+  height:.5em;
+  border-left:2px solid currentColor;
+  border-bottom:2px solid currentColor;
   transform:rotate(45deg);
-  margin-left:2px;
 }
 .back-link:hover,.back-link:focus-visible{color:var(--ink);background:var(--surface-tint)}
-.game-hero{padding:22px 0 44px}
+.game-hero{padding:6px 0 44px}
 .game-hero-top{display:flex;align-items:center;gap:28px;margin-bottom:24px}
 .game-hero-icon{
   flex:none;
@@ -321,7 +322,7 @@ footer{
   .section{padding:40px 0 48px}
   .section-head{display:block}
   .section-head .small{display:block;margin-top:6px}
-  .game-hero{padding:36px 0 28px}
+  .game-hero{padding:6px 0 28px}
   .game-hero-top{flex-direction:column;align-items:flex-start;gap:18px}
   .game-hero-icon{width:84px;height:84px;border-radius:18px}
   .feature-grid{grid-template-columns:1fr}
