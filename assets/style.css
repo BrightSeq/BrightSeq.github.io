@@ -122,8 +122,9 @@ h1 em{font-style:italic;font-weight:400;color:var(--amber)}
 .button-disabled:hover{background:var(--surface-tint);color:var(--ink-soft);transform:none}
 .button-disabled svg{flex:none;opacity:.75}
 .section{padding:56px 0 68px;border-top:1px solid var(--border)}
-.section-head{display:flex;justify-content:space-between;align-items:baseline;gap:20px;margin-bottom:28px}
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:28px}
 .section-head h2{margin-bottom:0}
+.section-head .eyebrow+h2{margin-top:10px}
 .small{font-size:13.5px;color:var(--ink-soft)}
 h2{font-size:32px;letter-spacing:-.015em;line-height:1.2;margin-bottom:24px}
 
