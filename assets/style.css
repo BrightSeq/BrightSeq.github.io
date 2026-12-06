@@ -24,6 +24,7 @@ body{
   background-image:radial-gradient(ellipse 75% 42% at 82% 0%,rgba(255,200,87,.14),transparent 65%);
   color:var(--ink);
   font-family:var(--sans);
+  font-size:16px;
   line-height:1.68;
   -webkit-font-smoothing:antialiased;
   overflow-x:clip;
@@ -79,7 +80,7 @@ nav a:hover{color:var(--ink);border-bottom-color:var(--amber)}
 .hero-mark{flex:none;width:300px;height:auto;filter:drop-shadow(0 16px 26px rgba(20,46,38,.18))}
 h1,h2,h3,p{margin-top:0}
 h1,h2,h3{font-family:var(--serif);font-weight:500;color:var(--ink);text-wrap:balance}
-h1{font-size:clamp(42px,5.8vw,68px);line-height:1.1;letter-spacing:-.025em;margin:18px 0 20px}
+h1{font-size:clamp(42px,5.6vw,68px);line-height:1.1;letter-spacing:-.025em;margin:18px 0 20px}
 h1 em{font-style:italic;font-weight:400;color:var(--amber)}
 .lead{color:var(--ink-muted);max-width:520px;font-size:17px;line-height:1.68}
 .button{
@@ -126,7 +127,7 @@ h1 em{font-style:italic;font-weight:400;color:var(--amber)}
 .section-head h2{margin-bottom:0}
 .section-head .eyebrow+h2{margin-top:10px}
 .small{font-size:13.5px;color:var(--ink-soft)}
-h2{font-size:32px;letter-spacing:-.015em;line-height:1.2;margin-bottom:24px}
+h2{font-size:clamp(26px,3vw,32px);letter-spacing:-.015em;line-height:1.2;margin-bottom:24px}
 
 /* Featured Game Card (warm light surface so dark game icons stand out) */
 .game-card{
@@ -222,7 +223,7 @@ h2{font-size:32px;letter-spacing:-.015em;line-height:1.2;margin-bottom:24px}
   border-radius:24px;
   box-shadow:0 14px 28px rgba(20,46,38,.22),0 3px 8px rgba(20,46,38,.1);
 }
-.game-hero h1{font-size:clamp(38px,5vw,56px);letter-spacing:-.02em;margin:10px 0 10px}
+.game-hero h1{font-size:clamp(36px,4.8vw,56px);letter-spacing:-.025em;margin:10px 0 10px}
 .game-hero .lead{max-width:660px;margin-bottom:0}
 .game-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:22px;font-size:14px}
 .game-actions .button{margin-top:0}
@@ -275,8 +276,8 @@ h2{font-size:32px;letter-spacing:-.015em;line-height:1.2;margin-bottom:24px}
   transition:border-color .16s ease;
 }
 .shot-card a:hover img,.shot-card a:focus-visible img{border-color:rgba(255,200,87,.55)}
-.shot-card figcaption{font-size:13px;color:var(--stage-muted);margin-top:11px;line-height:1.48}
-.shot-card figcaption strong{display:block;margin-bottom:3px;font-size:14.5px;font-weight:600;color:#f6f3eb}
+.shot-card figcaption{font-size:13.5px;color:var(--stage-muted);margin-top:11px;line-height:1.48}
+.shot-card figcaption strong{display:block;margin-bottom:3px;font-size:15px;font-weight:600;color:#f6f3eb}
 
 /* Feature cards */
 .feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
@@ -288,11 +289,11 @@ h2{font-size:32px;letter-spacing:-.015em;line-height:1.2;margin-bottom:24px}
   box-shadow:0 8px 22px rgba(20,46,38,.04);
 }
 .feature-card h3{font-size:21px;font-weight:500;letter-spacing:-.01em;margin:0 0 8px}
-.feature-card p{font-size:15px;color:var(--ink-muted);margin:0}
+.feature-card p{font-size:15.5px;color:var(--ink-muted);margin:0}
 
 /* Legal pages compatibility */
 .legal-hero{padding:48px 0 32px}
-.legal-hero h1{font-size:44px;letter-spacing:-.02em;margin:16px 0}
+.legal-hero h1{font-size:clamp(34px,4vw,44px);letter-spacing:-.02em;margin:16px 0}
 .policy{max-width:760px;padding-bottom:70px}
 .policy h2{font-size:24px;margin:34px 0 12px}
 .policy p,.policy li{font-size:15.5px;color:var(--ink-muted)}
