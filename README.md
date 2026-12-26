@@ -21,13 +21,15 @@ Static HTML/CSS for GitHub Pages (organisation site, repo `BrightSeq/BrightSeq.g
 - Studio name: BrightSeq.
 - Legal entity: 安徽明序科技有限公司 (Anhui Mingxu Technology Co., Ltd). The Chinese name is the registered name.
 - Registered address: 安徽省淮南市田家庵区朝阳街道龙湖路金大地龙湖中心3栋1003, 232000, China. This is the address on the verified Google payments profile.
-- Company email: mingxufortune@gmail.com. This is the address in the footer, the contact section and the website privacy notice.
-- Chalkdoku support stays mengjingchanyu@gmail.com. Do not replace it with the company email.
+- Company & Chalkdoku support email: peifeng.wang@brightseq.com. This is the address in the footer, the contact section, the support pages, and the website privacy notice.
 - The home page includes one `application/ld+json` Organization block. It is data for crawlers, not page behaviour. There is still no executable JavaScript.
 
 ## Still open
 
-- Chalkdoku's game privacy policy (`en/games/chalkdoku/privacy/`) and terms of use (`en/games/chalkdoku/terms/`). Privacy holds revision 4 (effective 19 November 2026, updated 29 November 2026) and terms hold revision 3 (effective 19 November 2026, updated 29 November 2026). Both are generated from the game repo (`python3 <game repo>/tools/release/policy_html.py en/games/chalkdoku/privacy/index.html` and `--doc terms en/games/chalkdoku/terms/index.html`; `--check` to compare); never edit the legal text here by hand. Both are public (`noindex` removed), linked from `en/games/chalkdoku/`, `en/privacy/`, and `sitemap.xml`. Open release items are tracked in the game repo's `docs/todo.md`.
+- Chalkdoku's game privacy policies and terms of use:
+  - iOS: `en/games/chalkdoku/privacy/ios/` and `en/games/chalkdoku/terms/ios/` (generated via `python3 <game repo>/tools/release/policy_html.py --doc privacy-ios|terms-ios`).
+  - Android: `en/games/chalkdoku/privacy/` and `en/games/chalkdoku/terms/` (generated via `--doc privacy|terms`; revision 4 / revision 3).
+  - Never edit the legal text here by hand; always regenerate from the game repo. All pages are public (no `noindex`) and listed in `sitemap.xml`. Open release items are tracked in the game repo's `docs/todo.md`.
 - Organization phone number. Play Console asks for one on an organization account, and it is shown on Google Play. It is not on this site because none has been provided.
 - Chalkdoku's store link. Add it only after the Play listing is public.
 - `app-ads.txt` at the site root. Add it only if a released build shows ads.
